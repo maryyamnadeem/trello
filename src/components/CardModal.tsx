@@ -1,19 +1,8 @@
-// src/components/CardModal.tsx
-// Final CardModal (TypeScript + React + Tailwind)
-// - Add menu (Checklist, Labels, Attachment, Members) — checklist stays in Add
-// - Description only (no default/prelaunch lists under it)
-// - Labels: legacy UI preserved (search, edit, create, scrollable)
-// - Attachments: dropdown to add items to attachments list
-// - Members: dropdown to add/select members
-// - Comments: WYSIWYG editor for add/edit, inline edit/delete/save
-// - No external icon library required (inline SVG icons used)
-// - All dropdowns scrollable, accessible attributes where practical
+
 
 import React, { useEffect, useRef, useState } from "react";
 import WysiwygEditor from "./WysiwygEditor";
 
-/* ----------------------------- Small inline icons ----------------------------- */
-/* Using small SVG components to avoid external icon dependency issues */
 
 const IconPencil = ({ className = "w-4 h-4" }: { className?: string }) => (
     <svg className={className} viewBox="0 0 24 24" fill="none" aria-hidden>
@@ -704,9 +693,7 @@ export default function CardModal({
                         </div>
                     </div>
 
-                    {/* NOTE: Per your request we removed the "default/prelaunch" checklist area that used to appear under Description.
-              All checklist interactions are available via the Add menu (Checklist), which you asked to stay at the top.
-              This keeps the description area clean per your instruction. */}
+
 
                 </div>
 
